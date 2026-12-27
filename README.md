@@ -32,3 +32,9 @@ pip install pandas numpy matplotlib pytest
 
 # Otomatik yazılım testlerini çalıştırın
 pytest -v test_ss_ped.py
+## 5. Örnek Çıktılar ve Test Sonuçları
+PyTest ile gerçekleştirilen 6 test senaryosunun tamamı (`TS-01` – `TS-06`) başarıyla (`6 passed`) doğrulanmıştır. Simülasyon analiz grafiği depodaki `ss_ped_analiz_grafik.png` dosyasında yer almaktadır.
+
+## 6. Google Colab Bağlantısı
+Projeyi tarayıcı üzerinden incelemek ve çalıştırmak için:
+* [Google Colab Çalışma Not Defteri](https://colab.research.google.com/drive/1nvfR-KRDTMx0ZEDP4FQbu8ABqavRLCGG?usp=sharing)
