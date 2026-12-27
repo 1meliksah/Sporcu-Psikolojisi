@@ -1,21 +1,34 @@
-# Sporcu Sakatlıklarının Sporcu Psikolojisindeki Etkisi - Karar Destek Sistemi
+# Sakatlık Sonrası Psikolojik Etki Değerlendirme ve Karar Destek Sistemi (SS-PED)
 
-Bu depo, **Araştırma Yöntem ve Teknikleri** dersi kapsamında geliştirilen **"Sakatlık Sonrası Psikolojik Etki Değerlendirme ve Karar Destek Sistemi (SS-PED)"** projesinin dokümantasyonunu, sistem tasarımlarını ve Google Colab prototip çalışmalarını içermektedir.
+Bu depo, Marmara Üniversitesi **Araştırma Yöntem ve Teknikleri** dersi final projesi kapsamında geliştirilen **Sakatlık Sonrası Psikolojik Etki Değerlendirme ve Karar Destek Sistemi (SS-PED)** yazılımının kaynak kodlarını, otomatik yazılım testlerini, UML diyagramlarını ve analiz çıktılarını içermektedir.
 
-## Projenin Amacı
-Sporcuların yaşadıkları fiziksel sakatlıkların (sakatlık süresi, tekrar sıklığı ve türü) ardından ortaya çıkan kaygı, motivasyon kaybı ve özgüven eksikliği gibi psikolojik etkileri sistematik olarak puanlamak; antrenör ve spor psikologlarına erken müdahale için veri odaklı bir karar destek mekanizması sunmaktır.
+## 1. Proje Özeti
+Sporcuların yaşadıkları fiziksel sakatlıkların ardından ortaya çıkan kaygı, motivasyon kaybı ve özgüven eksikliği gibi psikolojik faktörleri nicel verilere dönüştüren; antrenör ve spor psikologlarına sahaya dönüş (Return-to-Sport) kararlarında veri odaklı rehberlik sağlayan Python tabanlı karar destek sistemidir.
 
-## Depo İçeriği
-* `Sporcu_Psikolojisi_Analiz.ipynb`: Python (Pandas, NumPy, Matplotlib) kullanılarak geliştirilen risk skorlama algoritması, örnek veri seti simülasyonu ve görselleştirme modülü.
-* `README.md`: Proje özeti, mimari yapısı ve kullanım bilgileri.
+## 2. Depo Yapısı
+* `ss_ped_sistem.py`: Girdi doğrulama, fiziksel/psikolojik yük hesaplama, risk skorlama ve karar destek önerisi üreten ana yazılım modülü.
+* `test_ss_ped.py`: `PyTest` kütüphanesi kullanılarak yazılmış 6 adet otomatik yazılım testi (Birim, Sınır Değer Analizi, Kara Kutu, Beyaz Kutu, İstisna Yönetimi ve Entegrasyon testleri).
+* `SS_PED_Final.ipynb`: 20 sporculuk örnek veri seti simülasyonu, istatistiksel analiz ve test çalıştırma adımlarını içeren Google Colab not defteri.
+* `ss_ped_analiz_grafik.png`: Simülasyon sonuçlarını gösteren örnek analiz grafiği.
+* `use_case_diagram.png`, `class_diagram.png`, `activity_diagram.png`: Güncellenmiş sistem mimarisi UML diyagramları.
 
-## Kullanılan Teknolojiler ve Yöntemler
-* **Programlama Dili:** Python 3
-* **Veri Analizi ve Görselleştirme:** Pandas, NumPy, Matplotlib
-* **Geliştirme Ortamı:** Google Colab
-* **Sistem Modelleme:** UML (Use Case, Class ve Activity Diyagramları)
+## 3. Kullanılan Kütüphaneler
+* Python 3.10+
+* `pandas`
+* `numpy`
+* `matplotlib`
+* `pytest`
 
-## Google Colab Çalışma Bağlantısı
-Proje kodlarını doğrudan tarayıcı üzerinden incelemek ve çalıştırmak için:
-* [Google Colab Prototip Not Defteri] https://colab.research.google.com/drive/1e8iem2XfDgdua7nCEOWoKR7TE8fiwQBE?usp=sharing
+## 4. Kurulum ve Çalıştırma Talimatları
+Projeyi yerel bilgisayarınızda çalıştırmak için:
 
+```bash
+# Depoyu klonlayın
+git clone [https://github.com/1meliksah/Sporcu-Psikolojisi.git](https://github.com/1meliksah/Sporcu-Psikolojisi.git)
+cd Sporcu-Psikolojisi
+
+# Gerekli kütüphaneleri kurun
+pip install pandas numpy matplotlib pytest
+
+# Otomatik yazılım testlerini çalıştırın
+pytest -v test_ss_ped.py
